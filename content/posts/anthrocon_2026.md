@@ -1,4 +1,5 @@
 +++
+type = "post"
 title = "Anthrocon 2026"
 author = "Aured"
 description = "Summary of my AC26."

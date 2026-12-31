@@ -1,4 +1,5 @@
 +++
+type = "post"
 title = "Panel retrospective"
 author = "Aured"
 description = "How my Anthrocon went."

@@ -1,6 +1,6 @@
 +++
+type = "main"
 title = "About"
-author = "Aured"
 description = "A brief bio."
 published = 2025-05-23
 updated = 2026-12-17

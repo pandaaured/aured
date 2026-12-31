@@ -1,6 +1,6 @@
 +++
+type = "main"
 title = "Aured"
-author = "Aured"
 description = "Welcome to my homepage!"
 published = 2025-05-23
 updated = 2026-12-16

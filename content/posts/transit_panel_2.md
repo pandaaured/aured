@@ -1,4 +1,5 @@
 +++
+type = "post"
 title = "Planning my panel, part 2"
 author = "Aured"
 description = "Discussing my progress on the transit panel at AC25."

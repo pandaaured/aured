@@ -1,8 +1,8 @@
 +++
+type = "art_piece"
 title = "Winter Warmth"
 published = 2026-12-14
 
-[extra]
 image = "/art/auredart70.png"
 artist = ""
 +++

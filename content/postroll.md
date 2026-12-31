@@ -1,6 +1,6 @@
 +++
+type = "main"
 title = "Postroll"
-author = "Aured"
 description = "My collection of posts from assorted websites, usually informational or blog-like."
 published = 2025-12-16
 updated = 2026-12-17

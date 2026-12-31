@@ -1,4 +1,5 @@
 +++
+type = "post"
 title = "YOU CAN SEE EVERYTHING"
 author = "Aured"
 description = "Btw you can totally see everything..."
