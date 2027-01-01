@@ -1,5 +1,4 @@
 +++
-type = "post"
 title = "Summer 2026 Recap"
 author = "Aured"
 description = "An eventful summer with progress towards the future."

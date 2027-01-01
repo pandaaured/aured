@@ -1,5 +1,4 @@
 +++
-type = "main"
 title = "Aured"
 description = "Welcome to my homepage!"
 published = 2025-05-23

@@ -1,5 +1,4 @@
 +++
-type = "main"
 title = "About"
 description = "A brief bio."
 published = 2025-05-23

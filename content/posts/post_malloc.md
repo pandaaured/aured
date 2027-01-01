@@ -1,5 +1,4 @@
 +++
-type = "post"
 title = "My long awaited post malloc update post!"
 author = "Aured"
 description = "What I've been up to lately."

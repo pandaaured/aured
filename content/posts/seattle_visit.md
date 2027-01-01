@@ -1,5 +1,4 @@
 +++
-type = "post"
 title = "Seattle Retrospective"
 author = "Aured"
 description = "Seattle I am no longer in you"

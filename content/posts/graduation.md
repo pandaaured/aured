@@ -1,5 +1,4 @@
 +++
-type = "post"
 title = "Graduation"
 author = "Aured"
 description = "Is this relief? I am not sure."

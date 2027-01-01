@@ -1,8 +1,7 @@
 +++
-type = "art_piece"
 title = "Silly Easter Panda"
 published = 2026-12-14
-
+[extra]
 image = "/art/auredart78.png"
 artist = ""
 +++

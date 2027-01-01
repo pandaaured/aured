@@ -1,5 +1,4 @@
 +++
-type = "post"
 title = "Fall Break Update"
 author = "Aured"
 description = "An update on how I've been doing lately."

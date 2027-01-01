@@ -1,8 +1,7 @@
 +++
-type = "art_piece"
 title = "Why he so eyes?"
 published = 2026-12-14
-
+[extra]
 image = "/art/auredart64.png"
 artist = ""
 +++

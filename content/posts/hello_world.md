@@ -1,5 +1,4 @@
 +++
-type = "post"
 title = "My First Post"
 author = "Aured"
 description = "Basically what you think it is."

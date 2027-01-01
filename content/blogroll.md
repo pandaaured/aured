@@ -1,5 +1,4 @@
 +++
-type = "main"
 title = "Blogroll"
 description = "A list of sites with blogs that I am fond of and encourage you to check out."
 published = 2025-12-16

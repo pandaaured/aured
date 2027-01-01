@@ -1,5 +1,4 @@
 +++
-type = "main"
 title = "Miscellanea"
 description = "Anything else under the sun."
 published = 2025-05-23

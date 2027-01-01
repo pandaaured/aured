@@ -1,5 +1,4 @@
 +++
-type = "main"
 title = "Postroll"
 description = "My collection of posts from assorted websites, usually informational or blog-like."
 published = 2025-12-16

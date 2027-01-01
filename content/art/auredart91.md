@@ -1,8 +1,7 @@
 +++
-type = "art_piece"
 title = "Fluffy"
 published = 2026-12-14
-
+[extra]
 image = "/art/auredart91.png"
 artist = "goobysart"
 +++
